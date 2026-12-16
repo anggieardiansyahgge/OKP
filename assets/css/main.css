@@ -1330,6 +1330,58 @@ section,
 .sidebar-hidden .toggle-sidebar {
     left: 20px;
 }
+
+
+.dropdown-toggle::after {
+    float: right;
+    margin-top: 8px;
+    transition: transform 0.3s;
+}
+
+.dropdown-toggle[aria-expanded="true"]::after {
+    transform: rotate(180deg);
+}
+
+#menuMekaar {
+    list-style: none;
+    padding-left: 25px;
+}
+
+#menuMekaar li a {
+    font-size: 14px;
+    padding: 8px 10px;
+}
+
+
+#menuUlamm {
+    list-style: none;
+    padding-left: 25px;
+}
+
+#menuUlamm li a {
+    font-size: 14px;
+    padding: 8px 10px;
+}
+
+#menuSikp {
+    list-style: none;
+    padding-left: 25px;
+}
+
+#menuSikp li a {
+    font-size: 14px;
+    padding: 8px 10px;
+}
+
+#menuAdk {
+    list-style: none;
+    padding-left: 25px;
+}
+
+#menuAdk li a {
+    font-size: 14px;
+    padding: 8px 10px;
+}
 /*--------------------------------------------------------------
 # Starter Section Section
 --------------------------------------------------------------*/
